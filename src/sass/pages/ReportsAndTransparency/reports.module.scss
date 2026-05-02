@@ -1,0 +1,154 @@
+@use "@/sass/helpers/variables" as *;
+@use "@/sass/helpers/mixins" as *;
+
+.reportsPage {
+    background: $color-white;
+
+    .banner {
+        @include banner-section("@/assets/reports/reports-banner.png");
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    .types {
+        padding: 100px 0;
+        background: $bg-section;
+
+        .typeGrid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+
+            @media (max-width: 992px) {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+        }
+
+        .typeCard {
+            background: $color-white;
+            padding: 40px;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: $shadow-soft;
+            border: 1px solid $border-color;
+            transition: transform 0.3s ease;
+
+            &:hover {
+                transform: translateY(-10px);
+                border-color: $color-primary;
+            }
+
+            .icon {
+                font-size: 3rem;
+                color: $color-primary;
+                margin-bottom: 25px;
+                @include flex;
+            }
+
+            h3 {
+                font-size: 1.5rem;
+                margin-bottom: 15px;
+                color: $text-primary;
+            }
+
+            p {
+                color: $text-secondary;
+                line-height: 1.6;
+            }
+        }
+    }
+
+    .downloadList {
+        padding: 100px 0;
+
+        .reportGrid {
+            @include grid(300px, 3rem);
+            margin-top: 30px;
+        }
+
+        .reportCard {
+            background: $color-white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: $shadow-soft;
+            border: 1px solid $border-color;
+            transition: all 0.3s ease;
+            @include flex(column, space-between, stretch, 20px);
+
+            &:hover {
+                transform: translateY(-10px);
+                border-color: $color-primary;
+                box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+
+                .fileIcon {
+                    background: $color-primary;
+                    color: $color-white;
+                }
+            }
+
+            .cardHeader {
+                @include flex(row, space-between, center);
+
+                .fileIcon {
+                    width: 50px;
+                    height: 50px;
+                    background: $bg-section;
+                    color: $color-primary;
+                    border-radius: 12px;
+                    @include flex;
+                    font-size: 1.5rem;
+                    transition: all 0.3s ease;
+                }
+
+                .fileType {
+                    font-size: 1rem;
+                    font-weight: 700;
+                    color: $color-white;
+                    text-transform: uppercase;
+                    background: $color-secondary-dark;
+                    padding: 4px 10px;
+                    border-radius: 6px;
+                }
+            }
+
+            .cardBody {
+                h4 {
+                    font-size: 1.25rem;
+                    color: $text-primary;
+                    margin-bottom: 12px;
+                    line-height: 1.4;
+                }
+
+                .details {
+                    color: $text-secondary;
+                    font-size: 1.1rem;
+                    margin: 2rem 0;
+                    line-height: 1.6;
+                }
+
+                .meta {
+                    @include flex(row, flex-start, center, 15px);
+                    color: $text-muted;
+                    font-size: 1rem;
+
+                    span {
+                        @include flex(row, flex-start, center, 6px);
+                    }
+                }
+            }
+
+            .downloadBtn {
+                @include flex(row, center, center, 10px);
+                border: 1px solid $color-primary;
+                @include primary-link;
+                text-align: center;
+                @include flex(row, center, center, 10px);
+            }
+        }
+    }
+}

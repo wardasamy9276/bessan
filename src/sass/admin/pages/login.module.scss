@@ -1,0 +1,245 @@
+@use '@/sass/admin/helpers/variables' as *;
+@use '@/sass/helpers/mixins' as *;
+
+
+.loginPage {
+    min-height: 100vh;
+    @include flex(row, center, center);
+    background: $admin-bg;
+    background: radial-gradient(circle at top left, $admin-surface, $admin-bg, #000000);
+    padding: 1.5rem;
+    position: relative;
+    overflow: hidden;
+
+    &::before {
+        content: '';
+        position: absolute;
+        width: 150%;
+        height: 150%;
+        background: url('@/assets/login/stardust.webp');
+        animation: rotate 80s linear infinite;
+    }
+
+    &::after {
+        content: '';
+        position: absolute;
+        width: 400px;
+        height: 400px;
+        background: radial-gradient(circle, $admin-accent-dark 0%, transparent 70%);
+        top: -100px;
+        right: -100px;
+        filter: blur(50px);
+    }
+}
+
+.loginCard {
+    background: rgba(19, 22, 30, 0.7);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    padding: 3.5rem;
+    border-radius: 2.5rem;
+    box-shadow: 0 40px 100px -20px rgba(0, 0, 0, 0.8), $admin-shadow-accent;
+    width: 100%;
+    max-width: 480px;
+    text-align: center;
+    animation: fadeInScale 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
+    border: 1px solid $admin-border-light;
+    z-index: 1;
+    position: relative;
+}
+
+.logoContainer {
+    margin-bottom: 3rem;
+    @include flex(row, center, center);
+
+    img {
+        height: 90px;
+        border-radius: 50%;
+        object-fit: contain;
+        filter: drop-shadow(0 0 15px $admin-accent-glow);
+    }
+}
+
+.header {
+    margin-bottom: 3.5rem;
+
+    .badge {
+        display: inline-block;
+        padding: 0.5rem 1rem;
+        background: rgba(108, 99, 255, 0.15);
+        color: $admin-accent-light;
+        border-radius: $radius-full;
+        font-size: 0.875rem;
+        font-weight: 700;
+        margin-bottom: 1.5rem;
+        border: 1px solid $admin-accent-glow;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+    }
+
+    h1 {
+        font-size: 2.75rem;
+        font-weight: 800;
+        color: $admin-text-primary;
+        margin-bottom: 1rem;
+        letter-spacing: -0.03em;
+        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    }
+
+    p {
+        color: $admin-text-secondary;
+        font-size: 1.125rem;
+        font-weight: 500;
+    }
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.inputGroup {
+    text-align: right;
+
+    label {
+        display: block;
+        font-size: 1rem;
+        font-weight: 600;
+        color: $admin-text-primary;
+        margin-bottom: 0.75rem;
+        padding-right: 0.5rem;
+    }
+}
+
+.inputWrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+
+    input {
+        width: 100%;
+        padding: 1.125rem 3.5rem 1.125rem 1.25rem;
+        border: 2px solid $admin-border;
+        border-radius: 1.25rem;
+        font-size: 1.125rem;
+        transition: $transition-smooth;
+        background: $admin-surface-2;
+        color: $admin-text-primary;
+
+        &::placeholder {
+            color: $admin-text-muted;
+        }
+
+        &:focus {
+            outline: none;
+            border-color: $admin-accent;
+            box-shadow: 0 0 20px $admin-accent-glow, inset 0 0 10px rgba(108, 99, 255, 0.1);
+            background: $admin-surface-3;
+            transform: translateY(-2px);
+        }
+
+        &:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+    }
+
+    .icon {
+        position: absolute;
+        right: 1.25rem;
+        color: $admin-text-muted;
+        font-size: 2rem;
+        transition: $transition-fast;
+    }
+
+    &:focus-within .icon {
+        color: $admin-accent;
+        filter: drop-shadow(0 0 5px $admin-accent-glow);
+        transform: scale(1.1);
+    }
+}
+
+.loginButton {
+    background: linear-gradient(135deg, $admin-accent 0%, $admin-accent-dark 100%);
+    color: #ffffff;
+    border: none;
+    padding: 1.25rem;
+    border-radius: 1.25rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: $transition-smooth;
+    margin-top: 1.5rem;
+    @include flex(row, center, center);
+    gap: 1rem;
+    box-shadow: 0 15px 30px -5px $admin-accent-glow;
+
+
+    &:hover {
+
+        transform: translateY(-4px);
+        box-shadow: 0 25px 40px -10px $admin-accent-glow;
+
+
+    }
+
+    &:active {
+        transform: translateY(-1px);
+    }
+
+    &:disabled {
+        opacity: 0.7;
+        cursor: not-allowed;
+        transform: none;
+    }
+
+    .loadingIcon {
+        animation: spin 1s linear infinite;
+        font-size: 1.5rem;
+    }
+}
+
+
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: scale(0.95) translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 480px) {
+    .loginCard {
+        padding: 2rem;
+        border-radius: 1.5rem;
+    }
+
+    .header h1 {
+        font-size: 2rem;
+    }
+}

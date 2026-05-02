@@ -1,0 +1,149 @@
+@use "@/sass/admin/helpers/variables" as *;
+
+.alertContainer {
+    position: fixed;
+    bottom: 30px;
+    inset-inline-start: 30px;
+    z-index: 9999;
+    width: min(380px, 90vw);
+    background: $admin-surface-2;
+    color: $admin-text-primary;
+    padding: 1.5rem;
+    border-radius: $radius-xl;
+    box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    animation: slideUpFade 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    border-top: 2px solid $admin-accent;
+    backdrop-filter: blur(10px);
+
+    &[dir='rtl'] {
+        .closeBtn {
+            left: 10px;
+            right: auto;
+        }
+    }
+
+    &[dir='ltr'] {
+        .closeBtn {
+            right: 10px;
+            left: auto;
+        }
+    }
+
+    h4 {
+        margin: 0;
+        font-size: 1.25rem;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        color: $admin-text-primary;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        
+        svg {
+            color: $admin-accent;
+            filter: drop-shadow(0 0 8px rgba(108, 99, 255, 0.5));
+        }
+    }
+
+    p {
+        margin: 0;
+        font-size: 1rem;
+        line-height: 1.6;
+        color: $admin-text-secondary;
+        font-weight: 400;
+    }
+
+    .applyBtn {
+        margin-top: 0.5rem;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        background: $admin-accent;
+        color: $admin-bg;
+        text-decoration: none;
+        padding: 0.75rem 1.25rem;
+        border-radius: $radius-lg;
+        font-weight: 600;
+        letter-spacing: 0.3px;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        border: none;
+        outline: none;
+        box-shadow: 0 4px 15px $admin-accent-glow;
+        position: relative;
+        overflow: hidden;
+
+        &::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: 0.5s;
+        }
+
+        .btnIcon {
+            transition: transform 0.3s ease;
+        }
+
+        &:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(108, 99, 255, 0.4);
+            
+            &::after {
+                left: 100%;
+            }
+
+            .btnIcon {
+                transform: translateX(4px);
+            }
+        }
+
+        &[dir='rtl'] {
+            &:hover .btnIcon {
+                transform: translateX(-4px);
+            }
+        }
+
+        &:active {
+            transform: translateY(1px);
+        }
+    }
+
+    .closeBtn {
+        position: absolute;
+        top: 10px;
+        background: none;
+        border: none;
+        color: $admin-text-muted;
+        cursor: pointer;
+        transition: $transition-fast;
+        padding: 4px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        &:hover {
+            color: $admin-text-primary;
+            background: $admin-surface-3;
+        }
+    }
+}
+
+@keyframes slideUpFade {
+    0% {
+        transform: translateY(40px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}

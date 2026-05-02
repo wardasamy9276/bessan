@@ -1,0 +1,65 @@
+{
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "programs": "Programs",
+    "projects": "Projects",
+    "activities": "Activities",
+    "reports": "Reports",
+    "team": "Team Members",
+    "partners": "Partners",
+    "photos": "Photo Gallery"
+  },
+  "dashboard": {
+    "welcome": "Welcome back, Admin!",
+    "subtitle": "Here is what is happening with Beesan NGO today.",
+    "recent_activity": "Recent Activity",
+    "quick_actions": "Quick Actions"
+  },
+  "stats": {
+    "total_programs": "Total Programs",
+    "total_projects": "Total Projects",
+    "total_activities": "Total Activities",
+    "total_reports": "Total Reports",
+    "team_members": "Team Members",
+    "partners": "Partners",
+    "total_photos": "Total Photos"
+  },
+  "programs": {
+    "title": "Programs Management",
+    "subtitle": "Create, update and manage organization programs.",
+    "add_new": "Add Program"
+  },
+  "projects": {
+    "title": "Projects Management",
+    "subtitle": "Manage individual projects and their association with programs.",
+    "add_new": "Add Project"
+  },
+  "activities": {
+    "title": "Activities Management",
+    "subtitle": "Manage activities and link them to respective projects.",
+    "add_new": "Add Activity"
+  },
+  "reports": {
+    "title": "Reports Management",
+    "subtitle": "Upload and manage organization annual and quarterly reports.",
+    "add_new": "Upload Report"
+  },
+  "team": {
+    "title": "Team Management",
+    "subtitle": "Manage organization team members and staff profiles."
+  },
+  "partners": {
+    "title": "Partners Management",
+    "subtitle": "Manage logos and information of our supporting partners."
+  },
+  "photos": {
+    "title": "Photo Gallery",
+    "subtitle": "Manage documentary photos and gallery items."
+  },
+  "actions": {
+    "add_program": "Add Program",
+    "add_project": "Add Project",
+    "add_activity": "Add Activity",
+    "upload_photo": "Upload Photo"
+  }
+}

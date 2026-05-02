@@ -1,0 +1,17 @@
+{
+    "banner": {
+        "title": "Projects and Programs",
+        "description": "We work to empower communities through innovative and sustainable programs"
+    },
+    "influence": {
+        "title": "Our Influence",
+        "projects": "Projects",
+        "beneficiaries": "Beneficiaries",
+        "partners": "Partners",
+        "years": "Experience Years"
+    },
+    "media": {
+        "title": "Photos Documentary",
+        "description": "Visual documentation of the most important moments and activities in our various projects"
+    }
+}

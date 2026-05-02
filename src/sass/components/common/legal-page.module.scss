@@ -1,0 +1,233 @@
+@use "@/sass/helpers/variables" as *;
+@use "@/sass/helpers/mixins" as *;
+
+
+.pageWrapper {
+  min-height: 100vh;
+  background-color: $color-off-white;
+  padding-bottom: 8rem;
+
+  .banner {
+    height: 70vh;
+    min-height: 300px;
+    background:
+      linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+      var(--banner-hero-image, url("@/assets/privacy-and-policy.webp"));
+    background-size: cover;
+    background-position: center;
+    @include flex(column, center, center, 0);
+    color: $color-white;
+    padding: 2rem;
+
+    h1 {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      margin-bottom: 1.5rem;
+      font-weight: 700;
+    }
+
+    .lastUpdated {
+      font-size: 1.4rem;
+      opacity: 0.9;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 0.5rem 1.5rem;
+      border-radius: 20px;
+      backdrop-filter: blur(5px);
+    }
+  }
+
+  .contentWrapper {
+    max-width: 1000px;
+    margin: -60px auto 0;
+    padding: 0 2rem;
+    position: relative;
+    z-index: 10;
+  }
+
+
+  .introCard {
+    background: $color-white;
+    padding: 4rem;
+    border-radius: 15px;
+    box-shadow: $shadow-soft;
+    margin-bottom: 4rem;
+
+    h2 {
+      color: $color-primary;
+      font-size: 2.4rem;
+      margin-bottom: 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+
+      &::after {
+        content: "";
+        flex: 1;
+        height: 1px;
+        background: $color-gray-200;
+      }
+    }
+
+    p {
+      font-size: 1.6rem;
+      line-height: 1.8;
+      color: $text-secondary;
+    }
+  }
+
+
+  .section {
+    background: $color-white;
+    padding: 3rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    margin-bottom: 2rem;
+    border-left: 4px solid $color-primary;
+
+    &[dir="rtl"] {
+      border-left: none;
+      border-right: 4px solid $color-primary;
+    }
+
+    h3 {
+      font-size: 2rem;
+      color: $color-primary-dark;
+      margin-bottom: 1.5rem;
+    }
+
+    .sectionBody {
+      p {
+        font-size: 1.6rem;
+        margin-bottom: 1.5rem;
+        color: $text-primary;
+      }
+    }
+
+    // Grid of labelled item groups
+    .itemList {
+      @include grid(200px, 2rem);
+      margin-top: 1.5rem;
+
+      .item {
+        h4 {
+          font-size: 1.5rem;
+          color: $color-secondary;
+          margin-bottom: 0.8rem;
+          font-weight: 600;
+        }
+
+        ul {
+          li {
+            font-size: 1.4rem;
+            color: $text-secondary;
+            padding: 0.3rem 0;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+
+            &::before {
+              content: "•";
+              color: $color-primary;
+              font-weight: bold;
+            }
+          }
+        }
+      }
+    }
+
+    // Icon check list
+    .checkList {
+      li {
+        font-size: 1.5rem;
+        color: $text-secondary;
+        margin-bottom: 1rem;
+        display: flex;
+        align-items: flex-start;
+        gap: 1rem;
+        line-height: 1.6;
+
+        svg {
+          color: $color-primary;
+          flex-shrink: 0;
+          margin-top: 5px;
+        }
+      }
+    }
+  }
+
+
+  .mottoSection {
+    text-align: center;
+    margin-top: 6rem;
+    padding: 4rem;
+    background: $color-primary-dark;
+    color: $color-white;
+    border-radius: 15px;
+    position: relative;
+    overflow: hidden;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.05) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    p {
+      font-size: 2rem;
+      font-weight: 500;
+      line-height: 1.6;
+      max-width: 800px;
+      margin: 0 auto;
+      font-style: italic;
+    }
+  }
+}
+
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.sectionIconWrapper {
+  background: rgba(46, 125, 50, 0.1);
+  padding: 1rem;
+  border-radius: 12px;
+  color: #2e7d32;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.sectionTitle {
+  margin: 0;
+}
+
+
+@media (max-width: 768px) {
+  .pageWrapper {
+    .banner {
+      height: 30vh;
+    }
+
+    .contentWrapper {
+      margin-top: -30px;
+      padding: 0 1.5rem;
+    }
+
+    .introCard {
+      padding: 2.5rem;
+    }
+
+    .section {
+      padding: 2rem;
+    }
+  }
+}

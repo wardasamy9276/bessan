@@ -1,0 +1,235 @@
+@use "@/sass/helpers/variables" as *;
+@use "@/sass/helpers/mixins" as *;
+
+.about {
+
+
+    .banner {
+        @include banner-section("@/assets/about/about-banner.webp");
+    }
+
+    .bannerDescription {
+        z-index: 9999;
+        font-size: 1.5rem;
+    }
+
+    .container {
+        margin: 1rem 5rem;
+        padding: 1rem 5rem;
+    }
+
+    .vision_and_message {
+        background-color: $bg-section;
+
+        .valueItem {
+            @include flex(row, space-between, center, 4rem);
+            margin-bottom: 6rem;
+
+            &:last-child {
+                margin-bottom: 0;
+            }
+
+            &.reverse {
+                flex-direction: row-reverse;
+            }
+
+            .iconContainer {
+                flex: 1;
+                @include flex(row, center, center, 0);
+                background: radial-gradient(circle, rgba($color-primary, 0.1) 0%, transparent 70%);
+                padding: 4rem;
+                transition: transform 0.5s ease;
+
+                &:hover {
+                    transform: scale(1.05);
+
+                    .mainIcon {
+                        filter: drop-shadow(0 0 20px rgba($color-primary, 0.5));
+                        transform: rotate(-5deg);
+                    }
+                }
+
+                .mainIcon {
+                    color: $color-primary;
+                    filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.1));
+                    transition: all 0.5s ease;
+                }
+            }
+
+            .info {
+                flex: 1;
+                text-align: right;
+
+                h3 {
+                    font-size: 2.5rem;
+                    color: $color-primary;
+                    margin-bottom: 1rem;
+                    position: relative;
+                    display: inline-block;
+
+                    &::after {
+                        content: "";
+                        position: absolute;
+                        bottom: -5px;
+                        right: 0;
+                        width: 50px;
+                        height: 3px;
+                        background: $color-secondary;
+                    }
+                }
+
+                strong {
+                    display: block;
+                    font-size: 1.4rem;
+                    color: $text-primary;
+                    margin: 1.5rem 0;
+                    line-height: 1.4;
+                }
+
+                p {
+                    font-size: 1.1rem;
+                    color: $text-secondary;
+                    line-height: 1.8;
+                }
+            }
+        }
+    }
+
+    .values {
+        padding: 6rem 0;
+        background-color: $bg-main;
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2.5rem;
+            margin: 4rem 2rem;
+
+        }
+
+        .card {
+            background: $bg-card;
+            padding: 3rem 2rem;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: $shadow-soft;
+            border: 1px solid $border-color;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            @include flex(column, center, center, 0);
+
+            &:hover {
+                transform: translateY(-10px);
+                box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+                border-color: rgba($color-primary, 0.2);
+
+                .iconWrapper {
+                    background-color: $color-primary;
+                    color: $color-white;
+                    transform: rotateY(180deg);
+                }
+            }
+
+            .iconWrapper {
+                width: 70px;
+                height: 70px;
+                background-color: rgba($color-primary, 0.1);
+                color: $color-primary;
+                border-radius: 50%;
+                @include flex(row, center, center, 0);
+                font-size: 2rem;
+                margin-bottom: 2rem;
+                transition: all 0.5s ease;
+            }
+
+            h4 {
+                font-size: 1.6rem;
+                color: $text-primary;
+                margin-bottom: 1.2rem;
+                font-weight: 700;
+            }
+
+            p {
+                font-size: 1.2rem;
+                color: $text-secondary;
+                line-height: 1.6;
+            }
+        }
+    }
+
+    .team {
+        padding: 6rem 0;
+        background-color: $bg-section;
+
+        .members {
+            @include grid(280px, 30px);
+            margin-top: 4rem;
+        }
+
+    }
+}
+
+@media (max-width: 992px) {
+    .about {
+
+        .container {
+            margin: 1rem;
+            padding: 1rem;
+        }
+
+        .vision_and_message {
+            .valueItem {
+                padding: 0 1rem;
+                gap: 2rem;
+
+                .info h3 {
+                    font-size: 2rem;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .about {
+
+        .container {
+            margin: 0;
+            padding: 0;
+        }
+
+        .vision_and_message {
+            padding: 4rem 0;
+
+            .valueItem {
+                flex-direction: column !important;
+                text-align: center;
+                gap: 2rem;
+
+                .iconContainer .mainIcon {
+                    font-size: 80px;
+                }
+
+                .info {
+                    text-align: center;
+
+                    h3::after {
+                        right: 50%;
+                        transform: translateX(50%);
+                    }
+                }
+            }
+        }
+    }
+
+    .values {
+        .cards {
+            @include grid(100px, 2rem);
+        }
+    }
+
+    .team {
+        .members {
+            @include grid(250px, 2rem);
+        }
+    }
+}

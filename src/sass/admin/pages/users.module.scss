@@ -1,0 +1,35 @@
+@forward '@/sass/admin/helpers/page';
+@use '@/sass/admin/helpers/variables' as *;
+
+.userInfo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+
+    .userIcon {
+        font-size: 2rem;
+        color: $admin-text-secondary;
+    }
+}
+
+.roleBadge {
+    padding: 0.25rem 0.75rem;
+    border-radius: $radius-full;
+    font-size: 1.5rem;
+    font-weight: 800;
+
+    &.super-admin {
+        background-color: rgba($admin-accent, 0.1);
+        color: $admin-accent;
+    }
+
+    &.data-entry {
+        background-color: rgba(#10b981, 0.1);
+        color: #10b981;
+    }
+
+    &.social-media {
+        background-color: rgba(#f59e0b, 0.1);
+        color: #f59e0b;
+    }
+}

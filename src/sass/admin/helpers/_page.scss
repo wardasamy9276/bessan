@@ -1,0 +1,378 @@
+// ============================================================
+// Shared Admin Page Styles — dark mode
+// Used by all admin pages via their own module.scss files
+// ============================================================
+@use '@/sass/admin/helpers/variables' as *;
+@use '@/sass/helpers/mixins' as *;
+
+// ── Page Container ──────────────────────────────────────────
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+}
+
+// ── Page Header ─────────────────────────────────────────────
+.pageHeader {
+    @include flex(row, space-between, center, 1rem);
+    flex-wrap: wrap;
+
+    .pageTitle {
+        h2 {
+            font-size: 2rem;
+            font-weight: 700;
+            color: $admin-text-primary;
+            margin: 0 0 0.25rem;
+        }
+
+        p {
+            font-size: 1.5rem;
+            color: $admin-text-secondary;
+            margin: 0;
+        }
+    }
+}
+
+// ── Buttons ─────────────────────────────────────────────────
+.btnAdd {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: $admin-accent;
+    color: #fff;
+    padding: 0.625rem 1.25rem;
+    border-radius: $radius-md;
+    border: none;
+    font-size: 1.5rem;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: $transition-fast;
+    white-space: nowrap;
+    box-shadow: $admin-shadow-accent;
+
+    svg {
+        font-size: 2rem;
+        flex-shrink: 0;
+    }
+
+    &:hover {
+        background: $admin-accent-dark;
+        transform: translateY(-1px);
+    }
+
+    &:active {
+        transform: translateY(0);
+    }
+}
+
+.btnSubmit {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: $admin-accent;
+    color: #fff;
+    padding: 0.6875rem 1.5rem;
+    border-radius: $radius-md;
+    border: none;
+    font-size: 1.5rem;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: $transition-fast;
+    box-shadow: $admin-shadow-accent;
+
+    &:hover {
+        background: $admin-accent-dark;
+    }
+
+    &:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+    }
+}
+
+.btnExcel {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: #107c41; // Microsoft Excel green
+    color: #fff;
+    padding: 0.625rem 1.25rem;
+    border-radius: $radius-md;
+    border: none;
+    font-size: 1.2rem;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: $transition-fast;
+    white-space: nowrap;
+    box-shadow: 0 4px 15px rgba(16, 124, 65, 0.3);
+
+    svg {
+        font-size: 1.5rem;
+        flex-shrink: 0;
+    }
+
+    &:hover {
+        background: #0b5e31;
+        transform: translateY(-1px);
+    }
+
+    &:active {
+        transform: translateY(0);
+    }
+
+    &:disabled {
+        opacity: 0.7;
+        cursor: not-allowed;
+        transform: translateY(0);
+    }
+}
+
+.btnCancel {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: $admin-surface-3;
+    color: $admin-text-secondary;
+    padding: 0.6875rem 1.25rem;
+    border-radius: $radius-md;
+    border: 1px solid $admin-border;
+    font-size: 1.5rem;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: $transition-fast;
+
+    &:hover {
+        background: $admin-border;
+        color: $admin-text-primary;
+    }
+}
+
+// ── Form Grid ───────────────────────────────────────────────
+.formGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+
+    @media (max-width: 600px) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.fullWidth {
+    grid-column: 1 / -1;
+}
+
+// ── Form Actions ────────────────────────────────────────────
+.formActions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.75rem;
+    grid-column: 1 / -1;
+    padding-top: 0.5rem;
+    border-top: 1px solid $admin-border;
+    margin-top: 0.5rem;
+}
+
+// ── Table image thumbnail ───────────────────────────────────
+.imgTable {
+    width: 70px;
+    height: 70px;
+    border-radius: 2rem;
+    object-fit: cover;
+    border: 1px solid $admin-border;
+    background: $admin-surface-2;
+}
+
+
+
+// ── PDF Upload Zone ─────────────────────────────────────────
+.uploadZone {
+    border: 2px dashed $admin-border;
+    border-radius: $radius-md;
+    padding: 2rem;
+    text-align: center;
+    cursor: pointer;
+    transition: $transition-fast;
+    background: $admin-surface;
+    @include flex(column, center, center, 0.5rem);
+
+    svg {
+        font-size: 2rem;
+        color: $admin-text-muted;
+    }
+
+    p {
+        font-size: 1.5rem;
+        color: $admin-text-muted;
+        margin: 0;
+    }
+
+    &:hover,
+    &.active {
+        border-color: $admin-accent;
+        background: $admin-accent-glow;
+
+        svg {
+            color: $admin-accent-light;
+        }
+    }
+
+    input[type='file'] {
+        display: none;
+    }
+}
+
+// ── Image Preview ────────────────────────────────────────────
+.imagePreview {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: $radius-md;
+    overflow: hidden;
+    border: 1px solid $admin-border;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .removeImg {
+        position: absolute;
+        top: 6px;
+        left: 6px;
+        background: $admin-danger;
+        color: #fff;
+        border: none;
+        border-radius: 50%;
+        width: 26px;
+        height: 26px;
+        cursor: pointer;
+        @include flex(column, center, center, 0.5rem);
+        font-size: 0.875rem;
+        transition: $transition-fast;
+
+        &:hover {
+            transform: scale(1.1);
+        }
+    }
+}
+
+// ── Photo Gallery Grid ─────────────────────────────────────
+.photoGrid {
+    @include grid(180px, 1.25rem);
+}
+
+.photoCard {
+    position: relative;
+    border-radius: $radius-md;
+    overflow: hidden;
+    border: 1px solid $admin-border;
+    background: $admin-surface-2;
+
+    img {
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+        display: block;
+        transition: $transition-smooth;
+    }
+
+    .photoOverlay {
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.55);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.75rem;
+        opacity: 0;
+        transition: $transition-fast;
+
+        button {
+            background: rgba(255, 255, 255, 0.15);
+            border: none;
+            border-radius: 50%;
+            width: 36px;
+            height: 36px;
+            color: #fff;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            backdrop-filter: blur(4px);
+            transition: $transition-fast;
+
+            &:hover {
+                background: $admin-danger;
+            }
+        }
+    }
+
+    &:hover {
+        img {
+            transform: scale(1.04);
+        }
+
+        .photoOverlay {
+            opacity: 1;
+        }
+    }
+}
+
+// ── View Data Info ──────────────────────────────────────────
+.viewDataGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1.25rem;
+    padding: 1.5rem;
+    background: $admin-surface-2;
+    border-radius: $radius-md;
+    border: 1px solid $admin-border;
+    margin-bottom: 1.5rem;
+
+    p {
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+
+        strong {
+            font-size: 0.85rem;
+            color: $admin-text-muted;
+            font-weight: 600;
+        }
+
+        span {
+            font-size: 1.05rem;
+            color: $admin-text-primary;
+            font-weight: 500;
+            word-break: break-word;
+        }
+    }
+}
+
+.viewImagePreview {
+    grid-column: 1 / -1;
+    width: 100%;
+    margin-top: 0.5rem;
+    border-radius: $radius-md;
+    overflow: hidden;
+    border: 1px solid $admin-border;
+    background: $admin-surface-3;
+    padding: 0.5rem;
+
+    img {
+        width: 100%;
+        max-height: 400px;
+        object-fit: contain;
+        border-radius: 4px;
+        display: block;
+    }
+}

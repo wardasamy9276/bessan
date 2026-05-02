@@ -1,0 +1,101 @@
+{
+    "title": "Privacy Policy – Beesan Charitable Association",
+    "introduction": {
+        "title": "Introduction",
+        "content": "Beesan Charitable Association (hereinafter referred to as the \"Association\") is committed to protecting the privacy of all beneficiaries, donors, and visitors to its website. This policy explains how information is collected, used, and protected, especially as the Association works in supporting women, children, and vulnerable groups in the Gaza Strip, specifically in Khan Younis governorate – Qa' al-Qurain area."
+    },
+    "sections": [
+        {
+            "id": "collection",
+            "title": "First: Information We Collect",
+            "items": [
+                {
+                    "label": "Personal Information",
+                    "details": ["Full Name", "Phone Number", "Email", "Address"]
+                },
+                {
+                    "label": "Beneficiaries' Information",
+                    "details": ["Social Status", "Economic Situation", "Number of Family Members", "Health or Educational Status (when needed for program implementation)"]
+                },
+                {
+                    "label": "Donors' Information",
+                    "details": ["Contact Data", "Donation Details"]
+                },
+                {
+                    "label": "Usage Information",
+                    "details": ["Browsing data such as IP address, device type, and browser"]
+                }
+            ]
+        },
+        {
+            "id": "usage",
+            "title": "Second: How We Use Information",
+            "content": "The Association uses the information collected for the following purposes:",
+            "list": [
+                "Providing humanitarian and social services to beneficiaries",
+                "Assessing the needs of target groups",
+                "Managing developmental and relief programs and projects",
+                "Communicating with donors and beneficiaries",
+                "Improving the quality of services and the website",
+                "Preparing reports for supporting entities (while maintaining data confidentiality)"
+            ]
+        },
+        {
+            "id": "protection",
+            "title": "Third: Information Protection",
+            "content": "The Association is committed to taking the necessary measures to protect data, including:",
+            "list": [
+                "Storing data in secure systems",
+                "Restricting access to information to authorized personnel only",
+                "Using appropriate technical and administrative protection methods"
+            ]
+        },
+        {
+            "id": "sharing",
+            "title": "Fourth: Information Sharing",
+            "content": "The Association does not sell, rent, or share personal information with any third party, except in the following cases:",
+            "list": [
+                "When prior consent is obtained from the data owner",
+                "To comply with legal requirements",
+                "With partner or donor entities for project implementation purposes, while maintaining data confidentiality"
+            ]
+        },
+        {
+            "id": "children",
+            "title": "Fifth: Children's Privacy",
+            "content": "Due to the Association's work in the field of childhood, children's data is handled with extreme caution. Their data is not collected or used except with the consent of parents or responsible authorities, and in a way that serves the child's best interests."
+        },
+        {
+            "id": "rights",
+            "title": "Sixth: Users' Rights",
+            "content": "Users have the right to:",
+            "list": [
+                "Request to view their data",
+                "Request to modify or update their data",
+                "Request to delete their data (where possible)"
+            ]
+        },
+        {
+            "id": "cookies",
+            "title": "Seventh: Cookies",
+            "content": "The website may use cookies to improve user experience. Users can control them through browser settings."
+        },
+        {
+            "id": "amendments",
+            "title": "Eighth: Amendments to Privacy Policy",
+            "content": "The Association reserves the right to amend this policy at any time, and any updates will be published on this page."
+        },
+        {
+            "id": "contact",
+            "title": "Ninth: Contact Us",
+            "content": "For any inquiries regarding the privacy policy, you can contact the Association via:",
+            "list": [
+                "Email: info@beesanorg.com",
+                "Phone: +972599215938",
+                "Address: Gaza Strip – Khan Younis – Qa' al-Qurain Area"
+            ]
+        }
+    ],
+    "lastUpdated": "Last Update: 2026",
+    "motto": "Beesan Charitable Association – Working for women's empowerment, child protection, and supporting vulnerable groups towards a more just and stable society."
+}

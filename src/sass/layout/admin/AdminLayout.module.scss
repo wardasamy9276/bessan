@@ -1,0 +1,37 @@
+@use '@/sass/admin/helpers/variables' as *;
+
+.layout {
+    display: flex;
+    min-height: 100vh;
+    background: $admin-bg;
+    direction: rtl;
+    font-family: 'IBM Plex Sans Arabic', 'Almarai', sans-serif;
+    color: $admin-text-primary;
+}
+
+.main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.content {
+    padding: 2rem;
+    flex: 1;
+    overflow-y: auto;
+    background: $admin-bg;
+
+    @media (max-width: 768px) {
+        padding: 1rem;
+    }
+}
+
+.backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(4px);
+    z-index: 999;
+}

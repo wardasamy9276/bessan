@@ -1,0 +1,100 @@
+@use '@/sass/admin/helpers/variables' as *;
+@use '@/sass/helpers/mixins' as *;
+
+.header {
+    @include flex(row, space-between, center);
+    padding: 0 1.75rem;
+    height: 64px;
+    background: $admin-surface;
+    border-bottom: 1px solid $admin-border;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    flex-shrink: 0;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.right {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.toggleButton {
+    background: transparent;
+    border: none;
+    color: $admin-text-secondary;
+    cursor: pointer;
+    @include flex(row, center, center);
+    width: 40px;
+    height: 40px;
+    border-radius: $radius-md;
+    transition: $transition-fast;
+
+    &:hover {
+        background: $admin-surface-3;
+        color: $admin-accent-light;
+    }
+}
+
+.pageTitle {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: $admin-text-primary;
+    margin: 0;
+
+    @media (max-width: 600px) {
+        display: none;
+    }
+}
+
+.userProfile {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.5rem 0.875rem;
+    border-radius: $radius-md;
+    border: 1px solid $admin-accent;
+    background: $admin-surface-3;
+}
+
+.userInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 1px;
+
+    @media (max-width: 480px) {
+        display: none;
+    }
+}
+
+.userName {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: $admin-text-primary;
+    white-space: nowrap;
+}
+
+.userRole {
+    font-size: 1.2rem;
+    color: $admin-accent-light;
+    white-space: nowrap;
+}
+
+.avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: $admin-accent-glow;
+    border: 2px solid $admin-accent;
+    @include flex(row, center, center);
+    color: $admin-accent-light;
+    font-size: 1.25rem;
+    flex-shrink: 0;
+}

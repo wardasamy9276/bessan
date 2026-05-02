@@ -1,0 +1,15 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "aboutUs": "من نحن",
+    "services": "خدماتنا",
+    "projectsPrograms": "البرامج والمشاريع",
+    "newsEvents": "الأخبار والفعاليات",
+    "reportsTransparency": "الشفافية والتقارير",
+    "contactUs": "اتصل بنا"
+  },
+  "languageToggle": {
+    "ar": "العربية",
+    "en": "English"
+  }
+}

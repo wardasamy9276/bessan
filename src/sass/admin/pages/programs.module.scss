@@ -1,0 +1,130 @@
+@forward '@/sass/admin/helpers/page';
+
+@use '@/sass/admin/helpers/variables' as *;
+@use '@/sass/helpers/variables' as *;
+@use '@/sass/helpers/mixins' as *;
+
+.date {
+    color: #9ca3af;
+    font-size: 1rem;
+    display: inline-block;
+}
+
+.dynamicList {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background: $admin-surface;
+    border-radius: 8px;
+    border: 1px solid $admin-border;
+
+    .listHeader {
+        @include flex(row, space-between, center);
+        margin-bottom: 1rem;
+
+        h4 {
+            color: $admin-text-primary;
+            margin: 0;
+            font-size: 1.3rem;
+            font-weight: 900;
+        }
+    }
+}
+
+.listItem,
+.nestedItem {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+
+    input {
+        flex: 1;
+        padding: 0.2rem 0.5rem;
+        font-size: 1.2rem;
+    }
+}
+
+.gridItem {
+    display: grid;
+    grid-template-columns: 1fr 2fr auto;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    align-items: start;
+
+    textarea {
+        height: 80px;
+        resize: none;
+        padding: 0.2rem 0.5rem;
+        font-size: 1.2rem;
+    }
+
+    input {
+        padding: 0.2rem 0.5rem;
+        font-size: 1.2rem;
+    }
+}
+
+.complexItem {
+    background: #242832;
+    padding: 1rem;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+
+    .complexHeader {
+        display: flex;
+        gap: 0.5rem;
+        margin-bottom: 0.5rem;
+
+        input {
+            flex: 1;
+            font-weight: 600;
+            padding: 0.2rem 0.5rem;
+            font-size: 1.2rem;
+        }
+    }
+}
+
+.subList {
+    margin-left: 1rem;
+    padding-left: 1rem;
+    border-left: 2px solid $admin-accent-dark;
+}
+
+.btnSmallAdd,
+.btnNestedAdd {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    background: $admin-accent;
+    color: $color-white;
+    border: none;
+    padding: 0.25rem 0.75rem;
+    border-radius: 4px;
+    font-size: 1.3rem;
+    font-weight: 900;
+    cursor: pointer;
+    transition: opacity 0.2s;
+
+    &:hover {
+        opacity: 0.8;
+    }
+}
+
+.btnNestedAdd {
+    background: $admin-text-muted;
+    margin-top: 0.5rem;
+}
+
+.btnDelete {
+    background: $color-secondary-light;
+    color: $color-white;
+    border: none;
+    padding: 0.25rem;
+    border-radius: 4px;
+    font-size: 2rem;
+    cursor: pointer;
+    @include flex('row', 'center', 'center');
+
+    &:hover {
+        background: $color-secondary-dark;
+    }
+}

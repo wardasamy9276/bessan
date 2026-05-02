@@ -1,0 +1,52 @@
+@forward '@/sass/admin/helpers/page';
+
+.emptyState {
+    text-align: center;
+    padding: 4rem;
+    color: #5C6280;
+
+    p {
+        font-size: 2rem;
+        text-align: center;
+        margin-bottom: 1rem;
+    }
+
+    .uploadIcon {
+        opacity: 0.4;
+        margin-bottom: 12px;
+    }
+}
+
+.previewContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1rem;
+
+    .previewImage {
+        width: 70px;
+        height: 70px;
+        object-fit: cover;
+        border-radius: 8px;
+        border: 1px solid #2A2D3E;
+    }
+}
+
+.lightboxOverlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+    z-index: 3000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(8px);
+    cursor: zoom-out;
+
+    .lightboxImage {
+        max-width: 90vw;
+        max-height: 85vh;
+        border-radius: 12px;
+        box-shadow: 0 8px 40px rgba(0, 0, 0, 0.8);
+    }
+}

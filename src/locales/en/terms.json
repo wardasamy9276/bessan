@@ -1,0 +1,78 @@
+{
+    "title": "Terms and Conditions – Beesan Charity Association",
+    "introduction": {
+        "title": "Introduction",
+        "content": "These terms and conditions govern your use of the Beesan Charity Association website. By using the site, you agree to be bound by these terms in full."
+    },
+    "sections": [
+        {
+            "id": "definitions",
+            "title": "Definitions",
+            "list": [
+                "\"The Association\": Beesan Charity Association",
+                "\"The Website\": The official website of the Association",
+                "\"The User\": Any person using the website"
+            ]
+        },
+        {
+            "id": "eligibility",
+            "title": "Eligibility for Use",
+            "content": "The user must:",
+            "list": [
+                "Be an adult or use the website under the supervision of a parent or guardian",
+                "Use the website for lawful purposes only"
+            ]
+        },
+        {
+            "id": "intellectual_property",
+            "title": "Intellectual Property Rights",
+            "content": "All intellectual property rights related to the website and its content are reserved to the Beesan Charity Association, and no part of it may be copied or distributed without prior written permission."
+        },
+        {
+            "id": "obligations",
+            "title": "User Obligations",
+            "content": "The user agrees to:",
+            "list": [
+                "Provide correct information when registering or applying",
+                "Not use the website in a way that harms the association or others",
+                "Not upload or publish any harmful or illegal content"
+            ]
+        },
+        {
+            "id": "disclaimer",
+            "title": "Disclaimer",
+            "content": "The association bears no responsibility for:",
+            "list": [
+                "Any damages resulting from the use of the website",
+                "Service interruption or technical errors",
+                "Any decisions made based on published information"
+            ]
+        },
+        {
+            "id": "donations",
+            "title": "Donations (if any)",
+            "list": [
+                "All donations are made voluntarily",
+                "Donations cannot be refunded after completion, except in special cases determined by the association",
+                "The association is committed to using donations for the declared humanitarian purposes"
+            ]
+        },
+        {
+            "id": "termination",
+            "title": "Termination of Use",
+            "content": "The association reserves the right to terminate or restrict the use of any user who violates these terms."
+        },
+        {
+            "id": "law",
+            "title": "Applicable Law",
+            "content": "These terms are subject to the applicable laws of Palestine."
+        },
+        {
+            "id": "amendments",
+            "title": "Amendments",
+            "content": "The association reserves the right to amend these terms at any time, and continued use of the website is considered acceptance of the amendments."
+        }
+    ],
+    "lastUpdated": "Last updated: 2026",
+    "motto": "Beesan Charity Association – Working to empower women, protect children, and support vulnerable groups towards a more just and stable society."
+}

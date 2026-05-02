@@ -1,0 +1,30 @@
+{
+  "about": {
+    "title": "Beesan Charity",
+    "description": "Working to empower the underprivileged and provide humanitarian and developmental support to the Palestinian community through our diverse and sustainable programs."
+  },
+  "quickLinks": {
+    "title": "Quick Links",
+    "home": "Home",
+    "aboutUs": "About Us",
+    "projects": "Projects & Programs",
+    "news": "News & Events",
+    "reports": "Transparency & Reports"
+  },
+  "support": {
+    "title": "Support",
+    "contact": "Contact Us",
+    "donate": "Donate Now",
+    "faq": "FAQ",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "address": "Palestine - Gaza Strip - Khan Younis - Qaa Al-Qareen, east of the Islamic University",
+    "address2": "Khan Younis – Camp – Behind the UNRWA Clinic",
+    "phone": "+972599215938",
+    "email": "info@beesanorg.com"
+  },
+  "copyright": "© {year} Beesan Charity. All rights reserved."
+}

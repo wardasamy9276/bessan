@@ -1,0 +1,55 @@
+@use "@/sass/helpers/variables" as *;
+@use "@/sass/helpers/mixins" as *;
+
+.newsPage {
+    background: $bg-main;
+    min-height: 100vh;
+
+    .banner {
+        @include banner-section("@/assets/news/hero.webp");
+    }
+
+    .mainContent {
+        padding: 80px 0;
+        background: $bg-section;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+        @include flex(column, flex-start, stretch, 60px);
+    }
+
+    .loaderWrapper {
+        @include flex(row, center, center);
+        min-height: 400px;
+        width: 100%;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+        gap: 30px;
+        width: 100%;
+
+        @media (max-width: 768px) {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .noNews {
+        text-align: center;
+        padding: 60px;
+        background: $color-white;
+        border-radius: 20px;
+        box-shadow: $shadow-soft;
+        width: 100%;
+
+        p {
+            font-size: 1.5rem;
+            color: $text-muted;
+            font-weight: 500;
+        }
+    }
+}

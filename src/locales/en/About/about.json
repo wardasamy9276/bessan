@@ -1,0 +1,33 @@
+{
+    "banner": {
+        "title": "About Us",
+        "description": "Beesan Charity Association works to achieve sustainable development and social justice through specialized programs focusing on education, health, and humanitarian aid."
+    },
+    "vision": {
+        "title": "Our Vision",
+        "highlight": "The Bisan Association aspires to be the leading institution in promoting gender justice, protecting the most vulnerable groups in the local community, and achieving sustainable development."
+    },
+    "message": {
+        "title": "Our Mission",
+        "highlight": "The Bisan Charitable Society seeks to promote sustainable community development by empowering women, children, and youth, supporting vulnerable families, and providing integrated humanitarian and development services that meet basic needs and uphold human dignity. The Society works to build the capacities of individuals and local institutions, promote the values ​​of social solidarity and mutual support, and effectively respond to crises and emergencies, contributing to a more just and stable society."
+    
+    },
+    "values": {
+        "title": "Our Values",
+        "humanity": {
+            "title": "Humanity and Justice",
+            "description": "We believe in the value of every human being and strive to ensure justice and equality in all our programs and services."
+        },
+        "sustainability": {
+            "title": "Sustainability and Responsibility",
+            "description": "We are committed to sustainable practices and responsibility towards the environment and future generations."
+        },
+        "transparency": {
+            "title": "Transparency and Integrity",
+            "description": "We operate with full transparency and take responsibility for all our activities and decisions."
+        }
+    },
+    "team": {
+        "title": "Our Team"
+    }
+}

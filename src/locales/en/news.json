@@ -1,0 +1,16 @@
+{
+    "updates": {
+        "title": "Latest News & Events",
+        "description": "Stay updated with the latest happenings, stories, and impact of Beesan Charity."
+    },
+    "readMore": "Read More",
+    "banner": {
+        "title": "News & Community",
+        "description": "Discover how we are making a difference together across our project areas."
+    },
+    "noNews": "No news available at the moment.",
+    "notFound": "News item not found.",
+    "backToNews": "Back to News",
+    "gallery": "Image Gallery",
+    "video": "Video Presentation"
+}

@@ -1,0 +1,110 @@
+@use '@/sass/admin/helpers/variables' as *;
+@use '@/sass/helpers/mixins' as *;
+
+.container {
+    @include flex(column, center, center);
+    padding: 0.5rem 0;
+}
+
+.iconWrapper {
+    margin-bottom: 1.5rem;
+}
+
+.iconCircle {
+    width: 64px;
+    height: 64px;
+    background: $admin-danger-bg;
+    color: $admin-danger;
+    border-radius: 50%;
+    @include flex(row, center, center);
+    animation: pulseDanger 1s infinite;
+
+    .icon {
+        font-size: 2rem;
+    }
+}
+
+.content {
+    margin-bottom: 2rem;
+
+    .message {
+        color: $admin-text-secondary;
+        line-height: 1.6;
+        font-size: 1.2rem;
+        margin: 0;
+
+        strong {
+            color: $admin-danger;
+            font-weight: 600;
+            font-size: 1.5rem;
+        }
+    }
+}
+
+.actions {
+    display: flex;
+    width: 100%;
+    gap: 0.75rem;
+
+    button {
+        flex: 1;
+        padding: 0.8rem;
+        border-radius: $radius-md;
+        font-weight: 600;
+        font-size: 1.2rem;
+        cursor: pointer;
+        transition: $transition-fast;
+        border: none;
+    }
+}
+
+.btnCancel {
+    background: $admin-surface-3;
+    color: $admin-text-secondary;
+    border: 1px solid $admin-border !important;
+
+    &:hover:not(:disabled) {
+        background: $admin-border;
+        color: $admin-text-primary;
+    }
+
+    &:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+    }
+}
+
+.btnConfirm {
+    background: $admin-danger;
+    color: white;
+    box-shadow: 0 4px 12px rgba(239, 68, 68, 0.25);
+
+    &:hover:not(:disabled) {
+        background: rgba($admin-danger, 0.8);
+        transform: translateY(-2px);
+        box-shadow: 0 6px 16px rgba(239, 68, 68, 0.35);
+    }
+
+    &:active:not(:disabled) {
+        transform: translateY(0);
+    }
+
+    &:disabled {
+        opacity: 0.7;
+        cursor: not-allowed;
+    }
+}
+
+@keyframes pulseDanger {
+    0% {
+        box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.4);
+    }
+
+    70% {
+        box-shadow: 0 0 0 15px rgba(239, 68, 68, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(239, 68, 68, 0);
+    }
+}

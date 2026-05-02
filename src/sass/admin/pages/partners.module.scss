@@ -1,0 +1,250 @@
+@forward '@/sass/admin/helpers/page';
+@use '@/sass/admin/helpers/variables' as *;
+
+.headerActions {
+    display: flex;
+    gap: 10px;
+}
+
+.formSection {
+    grid-column: 1 / -1;
+    margin-top: 1.5rem;
+
+    &.largeMargin {
+        margin-top: 2.5rem;
+    }
+}
+
+.sectionHeader {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid $admin-border;
+
+    &.between {
+        justify-content: space-between;
+        margin-bottom: 1.5rem;
+        border-bottom: 2px solid $admin-accent;
+        padding-bottom: 0.75rem;
+    }
+}
+
+.sectionTitle {
+    margin: 0;
+    font-size: 1.5rem;
+    color: $admin-text-primary;
+    font-weight: 600;
+
+    &.bold {
+        font-size: 1.5rem;
+        font-weight: 700;
+    }
+}
+
+.sectionIcon {
+    color: $admin-accent;
+    font-size: 3rem;
+
+    &.large {
+        font-size: 2.5rem;
+        opacity: 0.3;
+    }
+}
+
+.tableContainer {
+    overflow-x: auto;
+    border-radius: 8px;
+    border: 1px solid $admin-border;
+    background: $admin-surface-2;
+}
+
+.benefitsTable {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 1rem;
+
+    thead tr {
+        background: $admin-surface-3;
+        color: $admin-text-secondary;
+    }
+
+    th {
+        padding: 12px 15px;
+        text-align: right;
+        font-weight: 600;
+        border-bottom: 1px solid $admin-border;
+        font-size: 1.2rem;
+    }
+
+    tbody {
+        color: $admin-text-primary;
+
+        tr {
+            border-bottom: 1px solid $admin-border;
+
+            &:last-child {
+                border-bottom: none;
+            }
+        }
+
+        td {
+            padding: 12px 15px;
+            font-size: 1.3rem;
+        }
+    }
+}
+
+.emptyState {
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 2rem;
+    background: $admin-surface-2;
+    border-radius: 8px;
+    color: $admin-text-muted;
+    border: 1px dashed $admin-border;
+
+    &.large {
+        padding: 2.5rem;
+        background: $admin-surface;
+        border-radius: 12px;
+        border-width: 2px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+}
+
+.btnAddService {
+    background: $admin-accent;
+    color: white;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    box-shadow: $admin-shadow-accent;
+    transition: $transition-fast;
+
+    &:hover {
+        background: $admin-accent-dark;
+    }
+}
+
+.btnRemoveService {
+    background: $admin-danger-bg;
+    color: $admin-danger;
+    border: 1px solid rgba($admin-danger, 0.3);
+    width: 42px;
+    height: 42px;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: $transition-fast;
+
+    svg {
+        font-size: 1.5rem;
+        font-weight: 300;
+        line-height: 1;
+    }
+
+    &:hover {
+        background: $admin-danger;
+        color: white;
+    }
+}
+
+.benefitsList {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.benefitItem {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr auto;
+    gap: 1rem;
+    background: $admin-surface-2;
+    padding: 1.25rem;
+    border-radius: 12px;
+    border: 1px solid $admin-border;
+    align-items: end;
+    box-shadow: $admin-shadow-md;
+}
+
+.input {
+    background: $admin-surface;
+    border: 1px solid $admin-border;
+    color: $admin-text-primary;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    width: 100%;
+    transition: $transition-fast;
+
+    &:focus {
+        outline: none;
+        border-color: $admin-accent;
+        box-shadow: 0 0 0 2px $admin-accent-glow;
+    }
+
+    &::placeholder {
+        color: $admin-text-muted;
+    }
+}
+
+.viewActions {
+    grid-column: 1 / -1;
+    margin-top: 15px;
+    text-align: left;
+}
+
+.filterSection {
+    background: $admin-surface-2;
+    padding: 1.5rem;
+    border-radius: 12px;
+    border: 1px solid $admin-border;
+    margin-bottom: 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1.25rem;
+    align-items: flex-end;
+    box-shadow: $admin-shadow-sm;
+
+    .filterGroup {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+
+        label {
+            font-size: 1.5rem;
+            color: $admin-text-secondary;
+            font-weight: 500;
+        }
+    }
+
+    .filterActions {
+        display: flex;
+        gap: 0.75rem;
+
+        @media (min-width: 1200px) {
+            grid-column: span 1;
+        }
+    }
+}
+
+.btnReset {
+    @extend .btnCancel;
+    padding: 0.6rem 1rem;
+    font-size: 1.5rem;
+    height: 42px;
+    justify-content: center;
+}

@@ -1,0 +1,70 @@
+@forward '@/sass/admin/helpers/page';
+@use '@/sass/admin/helpers/variables' as *;
+
+.aboutContainer {
+    padding: 1.5rem;
+    background-color: $admin-surface;
+    border: 1px solid $admin-border;
+    border-radius: $radius-md;
+    box-shadow: $admin-shadow-sm;
+    color: $admin-text-primary;
+
+    .formSection {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        margin-top: 1rem;
+
+        .imagePreviewContainer {
+            margin-top: 1rem;
+            margin-bottom: 1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            color: $admin-text-secondary;
+
+            .previewImage {
+                max-width: 300px;
+                max-height: 200px;
+                object-fit: contain;
+                border: 1px solid $admin-border-light;
+                border-radius: $radius-sm;
+                padding: 0.25rem;
+                background-color: $admin-surface-2;
+            }
+        }
+
+        .submitButtonContainer {
+            margin-top: 2rem;
+            display: flex;
+            justify-content: flex-end;
+
+            button {
+                background-color: $admin-accent;
+                color: #FFFFFF;
+                padding: 0.75rem 2rem;
+                font-family: inherit;
+                font-weight: bold;
+                font-size: 1.5rem;
+                border-radius: $radius-sm;
+                border: none;
+                cursor: pointer;
+                transition: $transition-fast;
+                box-shadow: $admin-shadow-accent;
+
+                &:hover:not(:disabled) {
+                    background-color: $admin-accent-dark;
+                    transform: translateY(-2px);
+                }
+
+                &:disabled {
+                    background-color: $admin-surface-3;
+                    color: $admin-text-muted;
+                    cursor: not-allowed;
+                    box-shadow: none;
+                    transform: none;
+                }
+            }
+        }
+    }
+}

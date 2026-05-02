@@ -1,0 +1,69 @@
+@use "../../helpers/variables" as *;
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 3rem;
+    flex-wrap: wrap;
+
+    .pageBtn {
+        width: 45px;
+        height: 45px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 12px;
+        background: #fff;
+        border: 1px solid rgba(0, 0, 0, 0.05);
+        color: $color-primary;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        cursor: pointer;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+
+        &:hover:not(.disabled) {
+            background: $color-primary;
+            color: #fff;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba($color-primary, 0.2);
+        }
+
+        &.active {
+            background: $color-primary;
+            color: #fff;
+        }
+
+        &.disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            background: #f8f9fa;
+        }
+
+        &.navBtn {
+            font-size: 1.2rem;
+            background: #f8f9fa;
+
+            &:hover:not(.disabled) {
+                background: $color-secondary;
+            }
+        }
+    }
+
+    .ellipsis {
+        color: #cbd5e0;
+        font-weight: bold;
+        letter-spacing: 2px;
+    }
+}
+
+[dir="rtl"] {
+    .pagination {
+        .navBtn {
+            svg {
+                transform: rotate(180deg);
+            }
+        }
+    }
+}

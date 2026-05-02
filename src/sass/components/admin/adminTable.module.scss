@@ -1,0 +1,153 @@
+@use '@/sass/admin/helpers/variables' as *;
+@use '@/sass/helpers/mixins' as *;
+
+.tableContainer {
+    background: $admin-surface;
+    border: 1px solid $admin-border;
+    border-radius: $radius-lg;
+    overflow: hidden;
+}
+
+.tableWrapper {
+    overflow-x: auto;
+
+    &::-webkit-scrollbar {
+        height: 4px;
+    }
+
+    &::-webkit-scrollbar-track {
+        background: $admin-surface-2;
+    }
+
+    &::-webkit-scrollbar-thumb {
+        background: $admin-border-light;
+        border-radius: 10px;
+    }
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.th {
+    padding: 1rem 1.25rem;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: $admin-text-primary;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    background: $admin-surface-2;
+    border-bottom: 1px solid $admin-border;
+    white-space: nowrap;
+
+}
+
+.tr {
+    border-bottom: 1px solid $admin-border;
+    transition: $transition-fast;
+    text-align: center;
+
+    &:last-child {
+        border-bottom: none;
+    }
+
+    &:hover {
+        background: $admin-surface-2;
+    }
+}
+
+.td {
+    padding: 0.875rem 1.25rem;
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: $admin-text-primary;
+    vertical-align: middle;
+}
+
+.actions {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: center;
+}
+
+.btnAction {
+    @include flex(column, center, center, 0.5rem);
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: $radius-sm;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: $transition-fast;
+
+    &.edit {
+        background: $admin-info-bg;
+        color: $admin-info;
+
+        &:hover {
+            background: $admin-info;
+            color: #fff;
+        }
+    }
+
+    &.delete {
+        background: $admin-danger-bg;
+        color: $admin-danger;
+
+        &:hover {
+            background: $admin-danger;
+            color: #fff;
+        }
+    }
+
+    svg {
+        font-size: 1.5rem;
+    }
+}
+
+// ── Empty & Loading states ──────────────────────────────────
+.emptyState {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    padding: 4rem 2rem;
+    color: $admin-text-muted;
+
+    svg {
+        font-size: 2.5rem;
+        opacity: 0.4;
+    }
+
+    p {
+        font-size: 0.9rem;
+        font-weight: 500;
+    }
+}
+
+// ── Skeleton Rows ───────────────────────────────────────────
+.skeletonRow td {
+    padding: 1rem 1.25rem;
+}
+
+.skeleton {
+    height: 14px;
+    background: linear-gradient(90deg, $admin-surface-2 25%, $admin-surface-3 50%, $admin-surface-2 75%);
+    background-size: 200% 100%;
+    border-radius: $radius-sm;
+    animation: shimmer 1.4s infinite linear;
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: 200% 0;
+    }
+
+    100% {
+        background-position: -200% 0;
+    }
+}

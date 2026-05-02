@@ -1,0 +1,58 @@
+{
+    "title": "Website Usage Policy – Beesan Charity Association",
+    "introduction": {
+        "title": "Introduction",
+        "content": "Welcome to the website of Beesan Charity Association. By using this website, you agree to comply with this usage policy, which aims to ensure safe and responsible use that serves the association's goals of supporting women, children, and vulnerable groups in the Gaza Strip - Khan Yunis (Qa' al-Qurain area)."
+    },
+    "sections": [
+        {
+            "id": "usage",
+            "title": "Website Usage",
+            "items": [
+                {
+                    "label": "Use of the website is permitted for the following purposes:",
+                    "details": [
+                        "Viewing the association's activities and programs",
+                        "Applying to benefit from the association's services",
+                        "Supporting and assisting the association's activities"
+                    ]
+                },
+                {
+                    "label": "Use of the website is prohibited for any of the following purposes:",
+                    "details": [
+                        "Publishing or sending any illegal or offensive content",
+                        "Attempting to hack or harm the website or its systems",
+                        "Impersonating any individual or entity"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "content",
+            "title": "Content",
+            "content": "All content published on the website (texts, images, logos) is the property of Beesan Charity Association, and it may not be used or republished without prior permission, except for personal, non-commercial use."
+        },
+        {
+            "id": "accuracy",
+            "title": "Accuracy of Information",
+            "content": "The association strives to ensure the accuracy of published information, but does not guarantee that the website is free of errors, and reserves the right to modify or update the content at any time without prior notice."
+        },
+        {
+            "id": "external_links",
+            "title": "External Links",
+            "content": "The website may contain links to external websites, and the association is not responsible for the content or policies of those websites."
+        },
+        {
+            "id": "suspension",
+            "title": "Suspension or Termination of Use",
+            "content": "The association has the right to suspend or terminate the access of any user who violates this policy without prior notice."
+        },
+        {
+            "id": "amendments",
+            "title": "Amendments",
+            "content": "The association reserves the right to amend the usage policy at any time, and continued use of the website is considered acceptance of the amendments."
+        }
+    ],
+    "lastUpdated": "Last updated: 2026",
+    "motto": "Beesan Charity Association – Working to empower women, protect children, and support vulnerable groups towards a more just and stable society."
+}
